@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>OSIS SMP Tamansiswa Batam — Berorganisasi • Berkarya • Menginspirasi</title>
+  <meta name="description" content="Website resmi OSIS SMP Tamansiswa Batam. Profil sekolah, struktur organisasi, KSP, BSP, MPLS, event, dan kontak resmi Organisasi Siswa Intra Sekolah SMP Tamansiswa Batam.">
+  <meta name="theme-color" content="#1d4ed8">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Splash Screen -->
+  <div id="splash" role="dialog" aria-label="Halaman pembuka OSIS SMP Tamansiswa Batam">
+    <canvas id="partikel" aria-hidden="true"></canvas>
+    <div class="geo g1" aria-hidden="true"></div>
+    <div class="geo g2" aria-hidden="true"></div>
+    <div class="geo g3" aria-hidden="true"></div>
+    <div class="geo g4" aria-hidden="true"></div>
+
+    <div class="splash-isi">
+      <span id="logo-splash" class="logo-splash">
+        <img src="assets/logo-osis.png" alt="Logo OSIS Perguruan Tamansiswa Batam" class="logo-img" loading="eager" decoding="async">
+      </span>
+      <h1 class="splash-judul">OSIS SMP TAMANSISWA BATAM</h1>
+      <p class="splash-slogan">Berorganisasi • Berkarya • Menginspirasi</p>
+      <div class="loader" aria-hidden="true"><span></span></div>
+      <button id="tombol-masuk" type="button">MASUK WEBSITE →</button>
+    </div>
+  </div>
+
+  <!-- Main Website -->
+  <div id="situs">
+    <header class="navbar" id="navbar">
+      <div class="wrap nav-dalam">
+        <a href="#/beranda" class="merek" aria-label="Beranda OSIS SMP Tamansiswa Batam">
+          <span id="logo-nav">
+            <img src="assets/logo-osis.png" alt="Logo OSIS Perguruan Tamansiswa Batam" class="logo-img" loading="eager" decoding="async">
+          </span>
+          <span class="merek-teks">
+            <b>OSIS SMP TAMANSISWA</b>
+            <small>Batam</small>
+          </span>
+        </a>
+
+        <nav aria-label="Navigasi utama">
+          <ul class="menu" id="menu">
+            <li><a href="#/beranda" data-rute="beranda">Beranda</a></li>
+            <li><a href="#/profil" data-rute="profil">Profil</a></li>
+            <li><a href="#/struktur" data-rute="struktur">Struktur Organisasi</a></li>
+            <li><a href="#/sosial" data-rute="sosial">Sosial Media</a></li>
+            <li><a href="#/mpls" data-rute="mpls">MPLS</a></li>
+            <li><a href="#/event" data-rute="event">Event</a></li>
+            <li><a href="#/hubungi" data-rute="hubungi">Hubungi</a></li>
+            <li><a href="https://wa.me/6285185739546?text=Hallo!" target="_blank" rel="noopener noreferrer" class="tbl-nav">Hubungi Kami</a></li>
+            <li><a href="https://tamvesta.web.id" target="_blank" rel="noopener noreferrer" class="tbl-nav tbl-nav-alt">Yuk Baca Tamvesta</a></li>
+          </ul>
+        </nav>
+
+        <button class="burger" id="burger" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="konten" tabindex="-1"></main>
+
+    <footer>
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <div class="foot-merek">
+              <span id="logo-foot">
+                <img src="assets/logo-osis.png" alt="Logo OSIS Perguruan Tamansiswa Batam" class="logo-img" loading="eager" decoding="async">
+              </span>
+              <div>
+                <b>OSIS SMP TAMANSISWA BATAM</b>
+                <span class="foot-slogan">Berorganisasi • Berkarya • Menginspirasi</span>
+              </div>
+            </div>
+            <p class="foot-desk">Organisasi Siswa Intra Sekolah SMP Tamansiswa Batam — wadah siswa untuk berkembang, berkarya, dan berkontribusi bagi sekolah.</p>
+            <div class="foot-sos" id="foot-sos">
+              <a href="https://instagram.com/osistamsisbatam" target="_blank" rel="noopener noreferrer" aria-label="Instagram OSIS">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                  <circle cx="12" cy="12" r="4.2"></circle>
+                  <circle cx="17.6" cy="6.4" r="1.2" fill="currentColor" stroke="none"></circle>
+                </svg>
+              </a>
+              <a href="https://tiktok.com/@osistmsbatam" target="_blank" rel="noopener noreferrer" aria-label="TikTok OSIS">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M16.5 3h-2.6v12.4a2.6 2.6 0 1 1-2.2-2.57V10.2a5.5 5.5 0 1 0 4.8 5.45V8.9a6.4 6.4 0 0 0 3.7 1.2V7.5a3.9 3.9 0 0 1-3.7-4.5z"></path>
+                </svg>
+              </a>
+              <a href="mailto:osistamsisbatam@gmail.com" aria-label="Email OSIS">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2.5" y="4.5" width="19" height="15" rx="2.5"></rect>
+                  <path d="m3 7 9 6 9-6"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h4>Navigasi</h4>
+            <ul>
+              <li><a href="#/beranda">Beranda</a></li>
+              <li><a href="#/profil">Profil Sekolah</a></li>
+              <li><a href="#/struktur">Struktur Organisasi</a></li>
+              <li><a href="#/sosial">Sosial Media</a></li>
+              <li><a href="#/mpls">MPLS</a></li>
+              <li><a href="#/event">Event</a></li>
+              <li><a href="#/hubungi">Hubungi</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4>Kontak</h4>
+            <ul>
+              <li><a href="https://wa.me/6285185739546?text=Hallo!" target="_blank" rel="noopener noreferrer">WhatsApp: +62 851-8573-9546</a></li>
+              <li><a href="mailto:osistamsisbatam@gmail.com">osistamsisbatam@gmail.com</a></li>
+              <li><a href="https://tamansiswabatam.com" target="_blank" rel="noopener noreferrer">tamansiswabatam.com</a></li>
+              <li><span>Komp. Naga Jaya, Buliang, Batu Aji, Batam</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="foot-bawah">© 2026 OSIS SMP Tamansiswa Batam. All Rights Reserved.</div>
+      </div>
+    </footer>
+  </div>
+
+  <button id="keatas" type="button" aria-label="Kembali ke atas">↑</button>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
